@@ -1,0 +1,7 @@
+эхо "# BasicsOFпрограммingCourse" >> README.md
+git init
+git добавить README.md
+git commit -m "первый коммит"
+git ветка -M main
+git удаленное дополнение происхождение https://github.com/flafixx911/BasicsOFProgrammingCourse.git
+git push -u происхождение main
